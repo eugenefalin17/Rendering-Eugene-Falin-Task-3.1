@@ -4,3 +4,31 @@
   padding: 2rem;
   text-align: center;
 }
+
+.cars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cars-header {
+  display: grid;
+  grid-template-columns: 2.5fr 2fr 1fr 2fr 1.5fr;
+  gap: 16px;
+  padding: 0;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.car-item {
+  display: grid;
+  grid-template-columns: 2.5fr 2fr 1fr 2fr 1.5fr;
+  align-items: center;
+  gap: 16px;
+
+  padding: 12px 0;
+}
+
+.price {
+  white-space: nowrap;
+}

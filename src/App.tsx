@@ -1,9 +1,8 @@
 import './App.css';
-import { carsList } from './cars.const';
+import CarsList from './CarsList';
 
 function App() {
-  console.log(carsList);
-  return <div>Hello here</div>;
+  return <CarsList />;
 }
 
 export default App;
